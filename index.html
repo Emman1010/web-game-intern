@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intern Quest System</title>
+
+    <!-- Phaser CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- UI BUTTONS -->
+    <div id="ui-layer">
+        <button onclick="attackBoss(10)">Small Bug Fix (-10 HP)</button>
+        <button onclick="attackBoss(25)">Major Refactor (-25 HP)</button>
+        <button onclick="attackBoss(50)">Nuclear Update (-50 HP)</button>
+        <button onclick="prestige()">Prestige (1000 XP)</button>
+
+        <hr>
+<h3>Inventory</h3>
+
+<div class="inventory-buttons">
+
+    <img src="Health-potion.png"
+     onclick="equipItem(0)"
+     class="item-btn"
+     title="Health Potion">
+
+    <img src="Swordd.png"
+         onclick="equipItem(1)"
+         class="item-btn"
+         title="Sword Upgrade">
+
+</div>
+
+<ul id="inventory-list"></ul>
+    </div>
+<h3 id="xp-text">XP: 0</h3>
+    <div id="game-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
